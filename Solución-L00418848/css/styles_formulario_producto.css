@@ -1,0 +1,152 @@
+/* ====== RESETEO GENERAL ====== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* ====== ENCABEZADO (LOGO) ====== */
+#contenedor-logo {
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.logo {
+    width: 220px;      /* Tamaño moderado */
+    height: auto;
+    display: block;
+    margin: 0 auto;    /* Centrado horizontal */
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+/* ====== SECCIONES ====== */
+.seccion {
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+.seccion h3 {
+    margin-top: -10px;
+    background-color: #fff;
+    display: inline-block;
+    padding: 0 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* ====== FILAS Y COLUMNAS ====== */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.col {
+    flex: 1;
+    min-width: 220px;
+    margin-right: 15px;
+}
+
+/* ====== ETIQUETAS Y CAMPOS ====== */
+label {
+    display: inline-block;
+    min-width: 150px;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 250px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* ====== CHECKBOX Y RADIO ====== */
+input[type="checkbox"],
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* ====== BOTONES ====== */
+.botones {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.botones input {
+    margin: 0 10px;
+    padding: 8px 14px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background-color: #f2f2f2;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.botones input:hover {
+    background-color: #e0e0e0;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 800px) {
+    .container {
+        width: 95%;
+    }
+
+    .row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .col {
+        margin-right: 0;
+        width: 100%;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    select,
+    textarea {
+        width: 100%;
+    }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Envío</title>
+    <link rel="stylesheet" href="css/styles_formulario_envio.css">
+    <!-- Usar defer para asegurar que el DOM esté cargado -->
+    <script src="js/script_formulario_envio.js" defer></script>
+</head>
+<body>
+
+    <!-- ================= PRIMER CONTENEDOR: LOGO ================= -->
+    <div class="container" id="contenedor-logo">
+        <div class="row">
+            <div class="col">
+                <!-- Logo clickeable que redirige a index.html -->
+                <a href="index.html">
+                    <img src="Img/logo_ESPE.png" alt="Logo ESPE" class="logo">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container" id="contenedor-envio">
+        <div class="row">
+            <!-- ===== COLUMNA 1: DIRECCIÓN DE ENVÍO ===== -->
+            <div class="col columna-envio">
+                <h2>Dirección de Envío</h2>
+
+                <form id="formEnvio">
+                    <label for="callePrincipal">Calle Principal:</label><br>
+                    <input type="text" id="callePrincipal" name="callePrincipal" required><br><br>
+
+                    <label for="calleTransversal">Calle Transversal:</label><br>
+                    <input type="text" id="calleTransversal" name="calleTransversal" required><br><br>
+
+                    <label><input type="checkbox" id="propietario"> Entrega al Propietario</label><br>
+                    <label><input type="checkbox" id="tercero"> Entrega a un Tercero</label><br><br>
+
+                    <label for="cantones">Cantones:</label><br>
+                    <select id="cantones" name="cantones" required>
+                        <option value="">Seleccione un cantón</option>
+                        <option value="quito">Quito</option>
+                        <option value="cumbaya">Cumbayá</option>
+                        <option value="tumbaco">Tumbaco</option>
+                        <option value="loschillos">Los Chillos</option>
+                        <option value="calderon">Calderón</option>
+                        <option value="pomasqui">Pomasqui</option>
+                    </select><br><br>
+
+                    <button type="button" id="enviarBtn" disabled>Enviar Datos</button>
+                </form>
+            </div>
+
+            <!-- ===== COLUMNA 2: INFORMACIÓN CONFIDENCIAL ===== -->
+            <div class="col columna-confidencial" id="formConfidencialContainer">
+                <!-- Aquí se cargará dinámicamente el formulario confidencial -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/* ====== RESETEO GENERAL ====== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+/* ====== LOGO ====== */
+#contenedor-logo {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.logo {
+  width: 240px; /* Un poco más grande */
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ====== FORMULARIO DE CONTACTO ====== */
+.contacto-box {
+  background-color: #fff;
+  width: 420px; /* Aumentado de 320px */
+  margin: 50px auto;
+  padding: 35px 40px; /* Más espacio interior */
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.contacto-box h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 22px; /* más grande */
+}
+
+/* ====== CAMPOS E ICONOS ====== */
+label {
+  font-weight: bold;
+  font-size: 15px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.input-icon {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 12px; /* más alto y espacioso */
+  margin-bottom: 20px;
+  background-color: #fafafa;
+}
+
+.input-icon span {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-icon input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  background: transparent;
+}
+
+/* ====== BOTÓN ====== */
+#btnEnviar {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(to bottom, #ffe066, #f4b400);
+  color: #333;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#btnEnviar:hover {
+  background: linear-gradient(to bottom, #f4b400, #ffe066);
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 600px) {
+  .contacto-box {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .logo {
+    width: 200px;
+  }
+}

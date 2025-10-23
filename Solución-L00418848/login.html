@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login Avanzado</title>
+  <link rel="stylesheet" href="css/styles_login.css" />
+  <script src="js/script_login.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= LOGO ================= -->
+  <div class="container" id="contenedor-logo">
+    <div class="row">
+      <div class="col">
+        <a href="index.html">
+          <img src="Img/logo_ESPE.png" alt="Logo ESPE" class="logo">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LOGIN / REGISTRO ================= -->
+  <div class="container">
+    <h2>Login</h2>
+
+    <div class="tabs">
+      <button class="tab-btn" data-tab="tab-login">Iniciar sesión</button>
+      <button class="tab-btn inactive" data-tab="tab-registro">Registrarse</button>
+    </div>
+
+    <form name="FormLoginAvanzado" id="FormLoginAvanzado">
+
+      <!-- TAB: Iniciar sesión -->
+      <div id="tab-login" class="tab-content active">
+        <div class="row">
+          <div class="col">
+            <label for="loginCorreo">Correo:</label><br />
+            <input type="email" id="loginCorreo" name="loginCorreo" required />
+          </div>
+          <div class="col">
+            <label for="loginPass">Contraseña:</label><br />
+            <input type="password" id="loginPass" name="loginPass" required />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <button type="submit">Ingresar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: Registrarse -->
+      <div id="tab-registro" class="tab-content">
+        <div class="row">
+          <div class="col">
+            <label for="regNombre">Nombre:</label><br />
+            <input type="text" id="regNombre" name="regNombre" required placeholder="Solo letras" />
+          </div>
+          <div class="col">
+            <label for="regApellido">Apellido:</label><br />
+            <input type="text" id="regApellido" name="regApellido" required placeholder="Solo letras" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="regCorreo">Correo:</label><br />
+            <input type="email" id="regCorreo" name="regCorreo" required placeholder="usuario@mail.com" />
+          </div>
+          <div class="col">
+            <label for="regTelefono">Teléfono (10 dígitos):</label><br />
+            <input type="text" id="regTelefono" name="regTelefono" maxlength="10" required placeholder="Ej: 0999999999" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="regPass">Contraseña:</label><br />
+            <input type="password" id="regPass" name="regPass" required placeholder="Mínimo 4 caracteres" />
+          </div>
+          <div class="col">
+            <label for="regPass2">Repetir Contraseña:</label><br />
+            <input type="password" id="regPass2" name="regPass2" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <button type="button" onclick="registrarUsuario()">Crear cuenta</button>
+          </div>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</body>
+</html>

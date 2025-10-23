@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulario de Contacto</title>
+  <link rel="stylesheet" href="css/styles_contacto.css" />
+  <script src="js/script_contacto.js" defer></script>
+</head>
+<body>
+
+  <!-- ======= LOGO ======= -->
+  <div class="container" id="contenedor-logo">
+    <a href="index.html">
+      <img src="Img/logo_ESPE.png" alt="Logo ESPE" class="logo">
+    </a>
+  </div>
+
+  <!-- ======= FORMULARIO ======= -->
+  <div class="contacto-box">
+    <h2>Contacto</h2>
+    <form name="FormContacto" id="FormContacto">
+      
+      <label for="correo">Correo Electrónico</label>
+      <div class="input-icon">
+        <span>📧</span>
+        <input type="text" id="correo" name="correo" placeholder="usuario@mail.com" required />
+      </div>
+
+      <label for="fecha">Fecha de Nacimiento</label>
+      <div class="input-icon">
+        <span>📅</span>
+        <input type="date" id="fecha" name="fecha" required />
+      </div>
+
+      <label for="telefono">Teléfono</label>
+      <div class="input-icon">
+        <span>📞</span>
+        <input type="text" id="telefono" name="telefono" maxlength="10" placeholder="10 dígitos" required />
+      </div>
+
+      <input type="button" id="btnEnviar" value="Enviar" onclick="enviarContacto(this)" />
+    </form>
+  </div>
+
+</body>
+</html>
